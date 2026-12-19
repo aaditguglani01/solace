@@ -5,13 +5,10 @@
 [![Download](https://img.shields.io/badge/Download-Solace.zip-white?style=for-the-badge&labelColor=black)](https://github.com/aaditguglani01/solace/releases/latest/download/Solace.zip)
 [![Downloads](https://img.shields.io/github/downloads/aaditguglani01/solace/total?style=for-the-badge&label=downloads&color=white&labelColor=black)](https://github.com/aaditguglani01/solace/releases)
 [![Release](https://img.shields.io/github/v/release/aaditguglani01/solace?style=for-the-badge&color=white&labelColor=black)](https://github.com/aaditguglani01/solace/releases/latest)
-[![Feedback](https://img.shields.io/badge/Give%20Feedback-2%20min-white?style=for-the-badge&labelColor=black)](https://forms.gle/NnGue15HiZ1Y7W1u5)
 
 Solace keeps a student's day in one calm, pitch-black window. You can plan your syllabus subject by subject and track every chapter and revision with live progress percentages. A timer, Pomodoro or stopwatch keeps you on task, and you can see how many days are left until your next exam. You can also keep separate to-do lists for school and everything else.
 
 There are no accounts, no ads and no internet connection. Everything stays on your Mac.
-
-**Tried Solace? [Tell me what you think](https://forms.gle/NnGue15HiZ1Y7W1u5). It takes 2 minutes and decides what I fix and build next.**
 
 *Designed and developed by **Aadit Guglani**. Built with AI-assisted development (Claude by Anthropic).*
 
@@ -29,39 +26,50 @@ There are no accounts, no ads and no internet connection. Everything stays on yo
 
 ## Features
 
-### ⏱ Time
-- **Timer:** type any duration (click a number and type, use ↑ ↓, press Return to start), or pick a preset. While it runs, you can add 5 minutes at any point.
-- **Pomodoro:** focus and break cycles with adjustable lengths, and the next phase can start automatically.
-- **Stopwatch:** with laps; the fastest lap shows in green and the slowest in red.
-- **Exams:** add *Boards*, *JEE*, *Pre-boards* or any exam with its date, and see **"89 days until Boards"** in big type.
-- **Stats:** study time today, this week and all time, plus a 7-day chart and your daily streak. You can optionally tag sessions with a subject to see time per subject.
-- **Clock**
+### 🏠 Home
+- **Day rings** for study, habits, today's plan and syllabus progress.
+- Today's plans, what's coming up this week, your next exam, study streak and pass status at a glance.
 
-### ✅ To-Do
-- Multiple lists (for example *To Do*, *School*, *Personal*). Double-click a list to rename it.
-- Ticked items slide down into a **Completed** section, so open tasks stay on top.
+### 📅 Planner
+- **Month** calendar and **Week** board. Add anything to any day, with an optional time, length and subject.
+- Repeating plans (daily, weekdays, weekly). Drag plans between days. Unfinished plans wait under "From earlier".
+- ▶ starts a timer for a plan, already tagged to its subject.
+
+### ⏱ Time
+- **Timer**, **Pomodoro** and **Stopwatch**, with +5 minutes and laps.
+- **Focus mode:** full screen, just the timer, with optional brown, pink or white noise.
+- **Exams:** "89 days until Boards" in big type.
+- **Stats:** today, week, month and all time, a lifetime heatmap, every session per day (delete accidental ones, with undo), streaks and time per subject.
+
+### ✅ Habits
+- A **monthly habit sheet**: tick boxes for every day, % and bars for each habit, and daily totals underneath.
+- Change your habits month by month (e.g. boards habits until March, summer habits after). Earlier months stay as they were.
+- **Pass days:** you decide what counts, e.g. 6 of 7 habits, specific habits done, or 8 hours studied.
 
 ### 📚 Syllabus
-- Add your own subjects and chapters. Nothing comes pre-loaded.
-- Tick each chapter when it's done, then add **Revision 1, 2, 3…** columns per subject.
-- Each subject shows a **percentage** and the top shows your **overall %**, weighted by number of chapters.
-- To add many chapters at once, paste a whole list with one chapter per line.
+- Subjects and chapters, revision columns, per-subject and overall %.
+- **Revisit queue:** finished chapters you haven't tested yourself on recently come back.
+- **🎲 Pick for me:** a random chapter to study or revise.
+- **Mock tests:** log scores and see your trend per subject.
 
-### ✨ Ambient light
-- A soft glow around the edges of your screen.
-- **Music mode:** takes the main colour of the Apple Music album cover and pulses to the beat.
-- **Color mode:** your own colours, drifting slowly.
-- **Follow Pomodoro:** warm while you focus, green on breaks. The edges flash when a timer ends.
+### ⭐ Year
+- Your **vision line** and **goals of the year** (as many as you like), many of them filling in automatically.
+- **Year in pixels**, a **weekly review**, and **milestones** you can edit.
 
-### 🔝 Notch timer
-- The running timer sits next to the MacBook notch. Hover over it for pause, +5, skip and reset.
+### ✨ Ambient light and notch
+- A glow around your screen that follows your Apple Music album colours and pulses to the beat (also works with Spotify), follows your Pomodoro, and flashes when a timer ends.
+- The **notch** shows your timer, the song playing (with controls) or days to your next exam.
+
+### 🎨 Themes
+- Midnight, Ocean, Wine, Sage, Ember, Dusk or your own colours, glass cards and dot-matrix numbers.
 
 ### ⌨️ Shortcuts
 | Key | Action |
 |---|---|
-| Space | Start / pause (Time tab) |
+| ⌘1 – ⌘8 | Home · Planner · Time · Habits · To-Do · Syllabus · Ambient · Year |
+| Space | Start / pause the timer |
+| ⇧⌘F | Focus mode (Esc to leave) |
 | ⌘N | New to-do |
-| ⌘1 – ⌘4 | Time · To-Do · Syllabus · Ambient |
 | ⌘, | Settings |
 
 ---
@@ -82,7 +90,7 @@ When asked, allow these optional permissions:
 
 ## Privacy
 
-Solace has no network code at all. Your lists, syllabus, exams and study time are stored as small files in `~/Library/Application Support/Solace` on your Mac. Use **File → Export Backup** to move them to another Mac.
+Solace has no network code at all. There are no accounts, analytics or tracking. Your lists, syllabus, exams and study time are stored as small files in `~/Library/Application Support/Solace` on your Mac. Use **File → Export Backup** to move them to another Mac.
 
 ## Build from source
 
