@@ -104,6 +104,12 @@
   .feature li::before { content: "—"; color: var(--faint); margin-right: 10px; }
   .frame { border-radius: 12px; overflow: hidden; border: 1px solid var(--stroke); background: var(--surface); }
 
+  /* Tour gallery */
+  .tour { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin-top: 48px; }
+  .tour figure { margin: 0; }
+  .tour figcaption { color: var(--dim); font-size: 14px; margin-top: 10px; }
+  @media (max-width: 820px) { .tour { grid-template-columns: 1fr; } }
+
   /* Small feature grid */
   .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 56px; }
   .card { background: var(--surface); border: 1px solid var(--stroke); border-radius: 16px; padding: 26px; }
@@ -159,6 +165,7 @@
   <nav>
     <a class="brand" href="#top"><img src="icon.png" alt="">Solace</a>
     <div class="nav-links">
+      <a href="#tour">Tour</a>
       <a href="#features">Features</a>
       <a href="#install">Install</a>
       <a href="#privacy">Privacy</a>
@@ -185,6 +192,22 @@
       <img src="glow.png" alt="Solace focus timer with a soft blue glow around the edges of the screen" width="2940" height="1912">
     </div>
   </div>
+
+  <section id="tour">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="kicker">Solace 2.0</p>
+        <h2>Plan the day. Track the habits. Own the year.</h2>
+        <p>Pick any theme: Midnight, Ocean, Wine, Sage and more.</p>
+      </div>
+      <div class="tour">
+        <figure class="reveal"><div class="frame"><img src="home.png" alt="Home with day rings and today's plans" loading="lazy" width="1600" height="1002"></div><figcaption>Home · day rings and today at a glance</figcaption></figure>
+        <figure class="reveal"><div class="frame"><img src="habits.png" alt="Monthly habit sheet" loading="lazy" width="1600" height="1022"></div><figcaption>Habits · your monthly sheet and pass days</figcaption></figure>
+        <figure class="reveal"><div class="frame"><img src="planner.png" alt="Month planner" loading="lazy" width="1600" height="1006"></div><figcaption>Planner · anything, any day</figcaption></figure>
+        <figure class="reveal"><div class="frame"><img src="year.png" alt="Year page" loading="lazy" width="1600" height="1002"></div><figcaption>Year · vision, goals and milestones</figcaption></figure>
+      </div>
+    </div>
+  </section>
 
   <section id="features">
     <div class="wrap">
